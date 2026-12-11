@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="id" class="h-full pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)] [--dot:#c9c9c9] dark:[--dot:#444]">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>GSAP Hover Grid</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="m-0 min-h-screen bg-white font-sans text-[#111] dark:bg-[#111] dark:text-[#f3f3f3]">
+    <nav class="fixed inset-x-0 top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between py-8">
+      <h1 class="text-xl font-medium">AkfalShamid.</h1>
+      <ul class="flex items-center justify-end gap-x-16">
+        <li class="text-xl font-reguler"><a href="">Home</a></li>
+        <li class="text-xl font-reguler"><a href="">About</a></li>
+        <li class="text-xl font-reguler"><a href="">Work</a></li>
+        <li class="text-xl font-reguler"><a href="">Contact</a></li>
+      </ul>
+    </nav>
+    <main class="relative min-h-screen">
+      <div id="dots-sections" class="relative">
+        <div id="grid" class="fixed inset-0 z-0 grid place-content-center touch-pan-y transition-opacity duration-300"></div>
+        <section class="pointer-events-none relative z-10 h-screen">
+          <section class="pointer-events-none relative z-10 mx-auto flex h-full w-full max-w-6xl flex-col justify-between pb-12 pt-24">
+            <div class="flex justify-between">
+              <h2 class="text-4xl font-semibold text-white">
+                Design &
+                <br />
+                Engineering
+              </h2>
+              <p class="max-w-60 text-xl text-gray-300">
+                Designing with empathy.
+                <br />
+                Building with precision.
+              </p>
+              <p class="max-w-100 text-xl text-gray-300">
+                I'm Akfal Shamid, a web developer and UI/UX designer. I turn ideas into clean, intuitive interfaces, then build them into websites that feel as good as they look.
+              </p>
+            </div>
+
+            <h1 class="pointer-events-none z-10 max-w-160 text-[clamp(28px,5vw,56px)] leading-[1.1] tracking-[-0.02em]">
+              Hello I Design
+              <br />
+              Interface &
+              <span class="text-[#888]">
+                Build
+                <br />
+                them for A website
+              </span>
+            </h1>
+          </section>
+        </section>
+        <section class="pointer-events-none relative z-10 h-full py-24">
+          <div class="mx-auto h-full w-full max-w-6xl">
+            <div class="flex gap-x-24">
+              <img src="src/img/WhatsApp Image 2023-03-30 at 20.09.39.jpg" class="aspect-square w-72 h-72 object-cover" alt="" />
+              <div class="flex flex-col gap-y-8">
+                <p class="text-5xl font-medium text-gray-400">
+                  I'm a fresh graduate in Software Engineering with
+                  <span class="text-white">1 year of hands-on experience</span>
+                  in
+                  <span class="text-white">web development</span>
+                  and
+                  <span class="text-white">UI/UX design.</span>
+                </p>
+                <p class="text-5xl font-medium text-gray-400">
+                  I design in
+                  <span class="text-white">Figma and build for the web</span>
+                  , so I can take a product from the first
+                  <span class="text-white">wireframe to a working website.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="pointer-events-none relative z-10 h-full py-32">
+          <div class="mx-auto h-full w-full max-w-6xl">
+            <div class="flex flex-col justify-center gap-y-12 text-center">
+              <h1 class="text-6xl font-semibold text-white">Education</h1>
+              <img src="src/img/logo-upi 1.png" class="mx-auto w-32" alt="" />
+              <h2 class="text-3xl font-medium text-white">Universitas Pendidikan Indonesia</h2>
+              <div class="flex w-full items-center justify-between border-t border-white pt-8">
+                <p class="max-w-48 w-full text-start text-lg">IPK : 3.68</p>
+                <p class="text-lg">Rekayasa Perangkat Lunak</p>
+                <p class="max-w-48 w-full text-lg">Sept 2022 - Oct 2026</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="tech relative h-screen w-full mx-auto overflow-hidden bg-[#181818]">
+        <div class="flex flex-col h-full justify-between">
+          <div class="flex w-full flex-col justify-center text-center">
+            <div class="flex w-max flex-nowrap items-center gap-x-8 py-4 border-b border-t border-gray-300">
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+            </div>
+            <div class="flex w-max flex-nowrap items-center gap-x-8 py-4 border-b border-t border-gray-300">
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+            </div>
+          </div>
+          <div class="flex w-max flex-nowrap items-center gap-x-8">
+            <img src="src/img/Bootstrap_logo 1.png" class="w-32" alt="" />
+            <img src="src/img/CSS3_logo_and_wordmark 1.png" class="w-32" alt="" />
+            <img src="src/img/Frame 17.png" class="w-32" alt="" />
+            <img src="src/img/Frame 18.png" class="w-32" alt="" />
+            <img src="src/img/Frame 19.png" class="w-32" alt="" />
+            <img src="src/img/Group 1.png" class="w-32" alt="" />
+            <img src="src/img/Laravel 1.png" class="w-32" alt="" />
+            <img src="src/img/mysql-logo-svgrepo-com 1.png" class="w-32" alt="" />
+            <img src="src/img/PHP-logo 1.png" class="w-32" alt="" />
+            <img src="src/img/postman-icon-svgrepo-com 1.png" class="w-32" alt="" />
+            <img src="src/img/Tailwind_CSS_Logo 1.png" class="w-32" alt="Tailwind CSS" />
+            <img src="src/img/Unofficial_JavaScript_logo_2 1.png" class="w-32" alt="" />
+            <img src="src/img/Whimsical Logo 1.png" class="w-32" alt="" />
+          </div>
+          <div class="flex w-full flex-col justify-center text-center">
+            <div class="flex w-max flex-nowrap items-center gap-x-8 py-4 border-b border-t border-gray-300">
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+            </div>
+            <div class="flex w-max flex-nowrap items-center gap-x-8 py-4 border-b border-t border-gray-300">
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Front End Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">Fullstack Developer</p>
+              <div class="h-6 w-6 shrink-0 rounded-full border border-white"></div>
+              <p class="shrink-0 whitespace-nowrap text-lg">UI/UX Design</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tech relative min-h-screen w-full mx-auto bg-[#ffffff] py-32">
+        <div class="max-w-6xl w-full mx-auto flex flex-col gap-y-10">
+          <h1 class="text-slate-900 text-6xl text-center font-semibold">Work Experience</h1>
+          <div class="relative ml-24 flex flex-col items-center justify-center gap-y-8 text-slate-900">
+            <div class="absolute bottom-0 left-41.75 top-0 w-px bg-slate-950"></div>
+            <div class="flex flex-col gap-y-12">
+              <div class="flex gap-x-12">
+                <div class="w-5.25 h-5.25 rounded-full border border-slate-950 bg-[#F1F5F9] z-10 mt-1"></div>
+                <div class="flex flex-col">
+                  <p class="text-slate-900 text-xl">September - Desember 2025</p>
+                  <h1 class="text-3xl font-medium">UI/UX Designer</h1>
+                  <p class="text-slate-900 text-xl">Lenna.AI</p>
+                  <ol>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+              <div class="flex gap-x-12">
+                <div class="w-5.25 h-5.25 rounded-full border border-slate-950 bg-[#F1F5F9] z-10 mt-1"></div>
+                <div class="flex flex-col">
+                  <p class="text-slate-900 text-xl">Februari - Juni 2025</p>
+                  <h1 class="text-3xl font-medium">Front-end Developer</h1>
+                  <p class="text-slate-900 text-xl">Gamelab</p>
+                  <ol>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                    <li class="ml-4 list-disc">
+                      <h6 class="text-lg font-medium">Lorem</h6>
+                      <p class="w-160 ml-4 list-disc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis dolores fugiat, eligendi dolorum odio, doloribus nisi accusantium illo debitis quia iure a laborum facilis esse? Quod eligendi
+                        eveniet quam minima.
+                      </p>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="work relative min-h-screen w-full mx-auto bg-[#ffffff] py-32">
+        <div class="flex flex-col max-w-6xl mx-auto items-center justify-center text-slate-950 gap-y-12">
+          <h1 class="text-slate-900 text-6xl text-center font-semibold">Work Experience</h1>
+          <div class="flex flex-col gap-y-4 w-full">
+            <div class="flex items-center justify-center gap-x-4">
+              <h3>Web Developer</h3>
+              <h3>UI/UX Designer</h3>
+            </div>
+            <div class="w-full flex items-center justify-between">
+              <div class="flex flex-col w-75">
+                <h2 class="text-2xl font-medium">Mobile Apps Lenna Chat</h2>
+                <p>UI/UX Design</p>
+              </div>
+              <img src="src/img/Desktop .png" class="w-100" alt="" />
+              <p class="w-75 text-2xl font-medium text-end">View</p>
+            </div>
+            <div class="w-full flex items-center justify-between">
+              <div class="flex flex-col w-75">
+                <h2 class="text-2xl font-medium">Website Yayasan Baitush Sholihin</h2>
+                <p>Website</p>
+              </div>
+              <img src="src/img/Desktop .png" class="w-100" alt="" />
+              <p class="w-75 text-2xl font-medium text-end">View</p>
+            </div>
+            <div class="w-full flex items-center justify-between">
+              <div class="flex flex-col w-75">
+                <h2 class="text-2xl font-medium">Website Bee.craft</h2>
+                <p>Website</p>
+              </div>
+              <img src="src/img/Desktop .png" class="w-100" alt="" />
+              <p class="w-75 text-2xl font-medium text-end">View</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="work relative min-h-screen w-full mx-auto pt-24">
+        <div class="flex flex-col max-w-6xl mx-auto text-slate-white gap-y-8">
+          <h1 class="text-white text-6xl font-medium border-b-2 border-white pb-6">Work Experience</h1>
+          <div class="flex flex-col w-full text-slate-white gap-y-6">
+            <div class="h-16 flex items-center justify-between border-b-2 border-white pb-4">
+              <h1 class="w-120">E-Course Belajar Fullstack Web Programing with AI.</h1>
+              <p class="w-35">EduWork</p>
+              <p class="w-40">Fullstack Developer</p>
+              <p class="w-35 text-end">26/11/2026</p>
+            </div>
+            <div class="h-16 flex items-center justify-between border-b-2 border-white pb-4">
+              <h1 class="w-120">Microsoft Excel: learn with Projects</h1>
+              <p class="w-35">Coursera</p>
+              <p class="w-40">Microsoft Excel</p>
+              <p class="w-35 text-end">01/08/2025</p>
+            </div>
+            <div class="h-16 flex items-center justify-between border-b-2 border-white pb-4">
+              <h1 class="w-120">Complete UI Designer:Visual Design, Prototype, Usability Tes</h1>
+              <p class="w-35">Build With Angga</p>
+              <p class="w-40">UI/UX Design</p>
+              <p class="w-35 text-end">06/09/2025</p>
+            </div>
+            <div class="h-16 flex items-center justify-between border-b-2 border-white pb-4">
+              <h1 class="w-120">Belajar ReactJS dalam program Kelas Online CODEPOLITAN.</h1>
+              <p class="w-35">Codepolitan</p>
+              <p class="w-40">Frontend Developer</p>
+              <p class="w-35 text-end">14/07/2025</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="work relative min-h-screen w-full mx-auto pt-24">
+        <div class="flex w-full max-w-6xl mx-auto justify-between">
+          <div class="flex flex-col gap-y-2 w-full">
+            <p>[Connect]</p>
+            <h1 class="text-4xl font-medium">Let's get in Touch</h1>
+          </div>
+          <div class="grid grid-cols-2 gap-4 w-full">
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">LinkedIn</h1>
+              <p>/in/AkfalShamid</p>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">Resume</h1>
+              <p>Download Here</p>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">Email</h1>
+              <p>akfaltara@gmail.com</p>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">Whatsapp</h1>
+              <p>+62 8560 3766 775</p>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">Instagram</h1>
+              <p>@akfalshamidy</p>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-xl font-medium">Github</h1>
+              <p>github.com/akfal</p>
+            </div>
+          </div>
+        </div>
+        <div class="absolute bottom-0 left-0 h-60 w-full bg-gray-100 pt-8 pl-4">
+          <p class="text-slate-950">Built from scratch in HTML, CSS and JavaScript, with GSAP, Lenis.</p>
+          <p class="text-slate-950">c 2026 Akfal Shamid Yunantara</p>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

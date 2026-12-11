@@ -1,0 +1,158 @@
+{
+  "projects": [
+    {
+      "id": "lenna-chat",
+      "title": "Lenna Chat",
+      "category": "UI/UX Design",
+      "hero": {
+        "roles": ["UI/UX DESIGNER", "MOBILE APPS"],
+        "tags": ["", ""],
+        "image": {
+          "src": "src/img/thumbnail_lenna.jpg",
+          "alt": ""
+        }
+      },
+      "description": "Lenna Chat adalah aplikasi mobile omni-channel yang membantu customer service mengelola dan membalas pesan pelanggan langsung dari handphone. Dengan kebutuhan komunikasi cepat yang terus meningkat, Lenna Chat menyediakan solusi terpadu yang memungkinkan agen merespons pesan dari berbagai platform dalam satu tampilan yang mudah diakses.",
+      "team": ["2 UI/UX Designer (Me)", "1 Mobile Developer", "2 Project Manager"],
+      "individualRole": "UI/UX Designer yang menangani konsep, user flow, desain 80+ screen beserta design system di Figma, hingga handoff ke developer.",
+      "gallery": {
+        "top": {
+          "src": "src/img/card-lenna-1.png",
+          "alt": ""
+        },
+        "left": [
+          {
+            "src": "src/img/card-lenna-2.png",
+            "alt": ""
+          },
+          {
+            "src": "src/img/card-lenna-3.png",
+            "alt": ""
+          }
+        ],
+        "right": {
+          "src": "src/img/card-lenna-4.png",
+          "alt": ""
+        }
+      },
+      "sections": {
+        "problem": {
+          "heading": "",
+          "text": "Banyak bisnis kesulitan mengelola komunikasi pelanggan yang tersebar di berbagai saluran, seperti telepon, email, media sosial, dan aplikasi pesan. Proses manual membuat respons lambat, efisiensi menurun, dan kepuasan pelanggan turun. Tanpa sistem terintegrasi, pemantauan kinerja dan peningkatan operasional menjadi sulit, sehingga menghambat pertumbuhan bisnis."
+        },
+        "opportunity": {
+          "heading": "",
+          "text": "Agen customer service semakin sering bekerja bergerak dan dituntut membalas cepat, tetapi sebagian besar alat pengelola pesan masih berfokus pada desktop. Ini membuka peluang untuk menghadirkan kotak masuk omni-channel dan manajemen tiket dalam satu aplikasi mobile, sehingga agen bisa merespons pelanggan dan menangani masalah kapan saja tanpa berpindah-pindah platform."
+        },
+        "solution": {
+          "heading": "",
+          "text": "Aku merancang antarmuka aplikasi mobile yang menyatukan pesan dari berbagai platform dalam satu tampilan, lengkap dengan manajemen tiket untuk melacak masalah dan bug pelanggan. Perancangan dimulai dari user persona, empathy map, dan user journey, lalu dilanjutkan ke user flow, site map, dan architecture diagram sebelum masuk ke desain visual. Hasilnya lebih dari 80 screen di Figma yang dibangun di atas design system dengan setidaknya 8 komponen utama, dan sekitar 95% rancangan sesuai dengan brief awal."
+        },
+        "learnings": {
+          "heading": "",
+          "text": "Desain yang baik harus bisa dibangun dan nyaman dipakai, karena presentasi rutin kepada tim dan masukan developer serta project manager mengubah banyak keputusan desain sejak tahap awal."
+        }
+      }
+    },
+    {
+      "id": "yayasan-baitush-sholihin",
+      "title": "Yayasan Baitush Sholihin",
+      "category": "Website",
+      "hero": {
+        "roles": ["Website Development", "Web Design"],
+        "tags": ["", ""],
+        "image": {
+          "src": "src/img/thumbnail_bs.jpeg",
+          "alt": ""
+        }
+      },
+      "description": "Website Yayasan Baitush Sholihin adalah website resmi untuk yayasan yang menaungi TK dan KOBER. Website ini menjadi pusat informasi bagi orang tua dan masyarakat, sekaligus wajah digital yayasan yang mudah diakses dari perangkat apa pun.",
+      "team": ["2 Fullstack", "2 Front-end (me)"],
+      "individualRole": "",
+      "gallery": {
+        "top": {
+          "src": "src/img/card-bs-1.png",
+          "alt": ""
+        },
+        "left": [
+          {
+            "src": "src/img/card-bs-2.png",
+            "alt": ""
+          },
+          {
+            "src": "src/img/card-bs-3.png",
+            "alt": ""
+          }
+        ],
+        "right": {
+          "src": "src/img/card-bs-4.png",
+          "alt": ""
+        }
+      },
+      "sections": {
+        "problem": {
+          "text": "Lembaga pendidikan anak usia dini sering mengandalkan informasi yang tersebar lewat pesan singkat, brosur, atau pengumuman langsung. Calon orang tua kesulitan menemukan informasi yang jelas dan terpercaya tentang lembaga, sementara pengelola yayasan harus mengulang penjelasan yang sama berkali-kali dan belum memiliki kanal resmi yang tertata."
+        },
+        "opportunity": {
+          "text": "Dengan satu website yang menyatukan profil yayasan, informasi TK dan KOBER, serta pengumuman terbaru, yayasan bisa membangun kepercayaan sejak pertama kali orang tua mencari informasi. Pengelola juga bisa memperbarui isi website sendiri, sehingga informasi selalu relevan tanpa bergantung pada pengembang."
+        },
+        "solution": {
+          "text": "Bersama tim, aku membangun website fullstack yang menyajikan informasi yayasan dalam tampilan yang bersih dan responsif. Pengerjaan dimulai dari konsultasi untuk menggali kebutuhan pengelola yayasan, dilanjutkan perancangan struktur halaman dan pengembangan antarmuka serta sistem di baliknya, sehingga konten bisa dikelola langsung oleh pihak yayasan."
+        },
+        "learnings": {
+          "text": "Menangani klien nyata mengajarkan bahwa kebutuhan paling penting justru muncul lewat dialog langsung, dan pembagian peran yang jelas dalam tim 4-5 orang menentukan seberapa lancar proyek berjalan."
+        }
+      }
+    },
+    {
+      "id": "beecraft",
+      "title": "Website Beecraft",
+      "category": "Website",
+      "hero": {
+        "roles": ["Fullstack Developer", "UI/UX Design", "Website", "Web Design", "Web Responsive"],
+        "tags": ["", ""],
+        "image": {
+          "src": "src/img/thumbnail_cf.jpeg",
+          "alt": ""
+        }
+      },
+      "description": "Website Bee.craft adalah halaman web yang memperkenalkan brand Bee.craft dan menampilkan produknya secara menarik. Website ini dirancang agar pengunjung bisa mengenal brand, melihat produk, dan menghubungi penjual dengan mudah dari perangkat apa pun.",
+      "team": ["Fullstack Developer (Me)", "1 UI/UX Designer (Me)"],
+      "individualRole": "Di proyek ini aku memegang semuanya sendiri, mulai dari ide dan desain sampai kode. Rasanya seperti membangun satu produk dari nol, dan aku belajar banyak dari setiap tahapnya.",
+      "gallery": {
+        "top": {
+          "src": "src/img/card-bc-1.png",
+          "alt": ""
+        },
+        "left": [
+          {
+            "src": "src/img/card-bc-2.png",
+            "alt": ""
+          },
+          {
+            "src": "src/img/card-bc-3.png",
+            "alt": ""
+          }
+        ],
+        "right": {
+          "src": "src/img/card-bc-4.png",
+          "alt": ""
+        }
+      },
+      "sections": {
+        "problem": {
+          "text": "Banyak usaha kecil hanya mengandalkan media sosial dan pesan pribadi untuk memasarkan produknya. Informasi produk tersebar dan mudah tenggelam, calon pembeli sulit menilai keseriusan dan kualitas usaha, dan pemilik harus menjelaskan hal yang sama berulang kali."
+        },
+        "opportunity": {
+          "text": "Satu halaman web yang rapi bisa menjadi etalase resmi: menampilkan identitas brand, produk unggulan, dan kontak dalam satu tempat. Dengan begitu calon pembeli mendapat kesan profesional sejak kunjungan pertama dan langsung tahu cara menghubungi penjual."
+        },
+        "solution": {
+          "text": "Aku merancang dan membangun website yang menonjolkan produk dan identitas brand dengan tampilan bersih serta responsif di berbagai ukuran layar. Alurnya dibuat sederhana, dari pengenalan brand ke produk, lalu ke ajakan untuk menghubungi, supaya pengunjung tidak perlu mencari informasi ke tempat lain."
+        },
+        "learnings": {
+          "text": "Proyek ini mengajarkan bahwa desain yang baik dimulai dari memahami apa yang ingin dilihat pengunjung, dan bahwa halaman yang sederhana dan fokus sering lebih efektif daripada halaman yang penuh fitur."
+        }
+      }
+    }
+  ]
+}

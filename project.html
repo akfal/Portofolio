@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akfal Shamid Yunantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/output.css" />
+    <style>
+      /* teks role jadi outline: dekoratif, tidak berebut perhatian dengan logo */
+      .role-outline p {
+        font-family: "Doto", monospace;
+        font-weight: 700;
+        font-size: 2.5rem;
+        line-height: 1;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255);
+      }
+    </style>
+  </head>
+  <body class="bg-[#111]">
+    <nav id="site-nav" class="fixed inset-x-0 top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between py-8 text-white">
+      <h1 class="text-xl font-medium">AkfalShamid.</h1>
+      <ul class="flex items-center justify-end gap-x-16">
+        <li class="text-xl font-reguler"><a href="index.html">Home</a></li>
+        <li class="text-xl font-reguler"><a href="">About</a></li>
+        <li class="text-xl font-reguler"><a href="">Work</a></li>
+        <li class="text-xl font-reguler"><a href="">Contact</a></li>
+      </ul>
+    </nav>
+    <section id="project-hero" class="tech relative mx-auto h-screen w-full overflow-hidden">
+      <div class="tp-inner flex h-full flex-col items-center justify-between pb-12 pt-24">
+        <div class="tp-fade role-outline flex w-full flex-col justify-center overflow-hidden text-center text-white">
+          <div id="hero-roles" class="role-left flex w-max flex-nowrap items-center gap-x-8 border-y border-white/20 py-4">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 8L3 12L7 16M17 8L21 12L17 16M14 4L10 20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" stroke-opacity="0.3" />
+            </svg>
+            <p class="shrink-0 whitespace-nowrap" data-role>Mobile Apps</p>
+            <div class="h-6 w-6 shrink-0 rounded-full border border-white/30"></div>
+            <p class="shrink-0 whitespace-nowrap" data-role>UI/UX Design</p>
+          </div>
+        </div>
+
+        <img id="hero-image" src="src/img/Desktop .png" class="tp-img relative z-10 mx-auto w-100" alt="Mobile Apps Lenna Chat" />
+
+        <div class="tp-fade flex flex-col items-center text-white">
+          <h1 id="hero-title">Mobile Apps Lenna Chat</h1>
+          <div class="flex items-center gap-x-2">
+            <p id="hero-tag-1">UI/UX Design</p>
+            <div class="mt-1 h-2 w-2 shrink-0 rounded-full bg-white/30"></div>
+            <p id="hero-tag-2">Mobile Design</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="deskription relative w-full mx-auto min-h-screen bg-white">
+      <div class="mx-auto flex max-w-5xl flex-col px-4 pt-24 gap-y-18">
+        <div class="flex justify-betwen">
+          <div class="flex flex-col basis-[70%] gap-y-3">
+            <div class="flex flex-col">
+              <p id="description-category" class="text-gray-400">[UI/UX Design]</p>
+              <h1 id="description-title" class="text-gray-400 text-2xl">Mobile Apps Lenna Chat</h1>
+            </div>
+            <p id="project-description" class="w-120">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum fuga minus debitis nulla optio quisquam provident, obcaecati necessitatibus nihil reiciendis deserunt error quod labore eaque nobis commodi
+              quaerat dignissimos quibusdam!
+            </p>
+          </div>
+          <div class="flex flex-col basis-[30%] gap-y-4">
+            <div class="flex flex-col">
+              <h1 class="text-gray-400 h-6">TEAM</h1>
+              <div id="project-team"></div>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-gray-400 h-6">INDIVIDUAL ROLE</h1>
+              <p id="individual-role" class="text-gray-400">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequatur at dolores velit error vitae in sapiente iusto animi quas aut? Aliquam velit</p>
+            </div>
+          </div>
+        </div>
+        <div class="mx-auto flex w-full flex-col gap-6">
+          <img id="gallery-top" src="src/img/Desktop .png" class="js-top aspect-video w-full rounded-lg border border-black/10 object-cover" alt="" />
+
+          <div id="galeri" class="grid h-120 grid-cols-2 grid-rows-2 gap-6">
+            <img id="gallery-left-1" src="src/img/Desktop .png" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+            <img id="gallery-right" src="src/img/Desktop .png" class="js-right row-span-2 h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+            <img id="gallery-left-2" src="src/img/Desktop .png" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+          </div>
+        </div>
+        <div class="w-full h-px bg-gray-400"></div>
+        <div class="flex justify-betwen pb-12">
+          <div class="flex flex-col gap-y-3">
+            <div class="flex flex-col">
+              <p class="text-gray-400">[Problem]</p>
+              <h1 id="problem-heading" class="text-gray-400 text-2xl">Mobile Apps Lenna Chat</h1>
+            </div>
+            <p id="problem-text" class="">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum fuga minus debitis nulla optio quisquam provident, obcaecati necessitatibus nihil reiciendis deserunt error quod labore eaque nobis commodi
+              quaerat dignissimos quibusdam!
+            </p>
+          </div>
+        </div>
+        <div class="w-full h-px bg-gray-400"></div>
+        <div class="flex justify-betwen pb-12">
+          <div class="flex flex-col gap-y-3">
+            <div class="flex flex-col">
+              <p class="text-gray-400">[Opportunity]</p>
+              <h1 id="opportunity-heading" class="text-gray-400 text-2xl">Mobile Apps Lenna Chat</h1>
+            </div>
+            <p id="opportunity-text" class="">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum fuga minus debitis nulla optio quisquam provident, obcaecati necessitatibus nihil reiciendis deserunt error quod labore eaque nobis commodi
+              quaerat dignissimos quibusdam!
+            </p>
+          </div>
+        </div>
+        <div class="w-full h-px bg-gray-400"></div>
+        <div class="flex justify-betwen pb-12">
+          <div class="flex flex-col gap-y-3">
+            <div class="flex flex-col">
+              <p class="text-gray-400">[Solution]</p>
+              <h1 id="solution-heading" class="text-gray-400 text-2xl">Mobile Apps Lenna Chat</h1>
+            </div>
+            <p id="solution-text" class="">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum fuga minus debitis nulla optio quisquam provident, obcaecati necessitatibus nihil reiciendis deserunt error quod labore eaque nobis commodi
+              quaerat dignissimos quibusdam!
+            </p>
+          </div>
+        </div>
+        <div class="w-full h-px bg-gray-400"></div>
+        <div class="flex justify-betwen pb-32">
+          <div class="flex flex-col gap-y-3">
+            <div class="flex flex-col">
+              <p class="text-gray-400">[Learnings]</p>
+              <h1 id="learnings-heading" class="text-gray-400 text-2xl">Mobile Apps Lenna Chat</h1>
+            </div>
+            <p id="learnings-text" class="">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum fuga minus debitis nulla optio quisquam provident, obcaecati necessitatibus nihil reiciendis deserunt error quod labore eaque nobis commodi
+              quaerat dignissimos quibusdam!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="next-project" class="bg-white px-4 pb-24">
+      <div class="mx-auto max-w-5xl">
+        <a id="next-project-link" href="#" class="group flex items-center justify-between gap-8 border-t border-gray-300 pt-8">
+          <div class="flex flex-col gap-2">
+            <p class="text-gray-400">[Next Project]</p>
+            <h2 id="next-project-title" class="text-3xl text-gray-900 transition-colors group-hover:text-gray-500">Project</h2>
+            <p id="next-project-category" class="text-gray-500">Project</p>
+          </div>
+          <img id="next-project-image" src="src/img/thumbnail_lenna.jpg" alt="" class="h-32 w-48 rounded-lg object-cover sm:h-48 sm:w-72" />
+        </a>
+      </div>
+    </section>
+    <section id="contact" class="work relative w-full bg-[#111] px-6 pb-24 pt-64 text-white">
+      <div class="contact-content mx-auto flex w-full max-w-6xl justify-between">
+        <div class="flex w-full flex-col gap-y-2">
+          <p>[Connect]</p>
+          <h1 class="text-4xl font-medium">Let's get in Touch</h1>
+        </div>
+        <div class="grid w-full grid-cols-2 gap-4">
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">LinkedIn</h1>
+            <p>/in/AkfalShamid</p>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">Resume</h1>
+            <p>Download Here</p>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">Email</h1>
+            <p>akfaltara@gmail.com</p>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">Whatsapp</h1>
+            <p>+62 8560 3766 775</p>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">Instagram</h1>
+            <p>@akfalshamidy</p>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-xl font-medium">Github</h1>
+            <p>github.com/akfal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer reveal: taruh paling akhir, setelah semua section -->
+    <footer id="footer" class="relative h-[40vh] w-full [clip-path:inset(0)]">
+      <div class="footer-inner fixed inset-x-0 bottom-0 h-[40vh]">
+        <img src="https://images.unsplash.com/photo-1595434971780-79d5c20c5090?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="absolute inset-0 h-full w-full object-cover" alt="" />
+        <div class="relative z-10 p-8 text-white">
+          <p>Built from scratch in HTML, CSS and JavaScript, with GSAP, Lenis.</p>
+          <p>© 2026 Akfal Shamid Yunantara</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+    <script src="project.js"></script>
+  </body>
+</html>
