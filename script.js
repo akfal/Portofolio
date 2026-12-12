@@ -534,8 +534,15 @@ document.fonts.ready.then(() => {
   // teks muncul saat baris mendekati tengah layar
   const update = () => {
     const center = window.innerHeight / 2;
+    const isMobile = window.matchMedia("(max-width: 767px)").matches;
 
     rows.forEach((row) => {
+      if (isMobile) {
+        gsap.set(row.querySelector(".pj-info"), { opacity: 1, x: 0 });
+        gsap.set(row.querySelector(".pj-view"), { opacity: 1, x: 0 });
+        return;
+      }
+
       const r = row.getBoundingClientRect();
       const d = Math.abs(r.top + r.height / 2 - center);
 
@@ -560,13 +567,16 @@ document.fonts.ready.then(() => {
 document.fonts.ready.then(() => {
   // 1) section project diam, sertifikat naik menimpa
   if (document.querySelector("#project")) {
-    ScrollTrigger.create({
-      trigger: "#project",
-      start: "bottom bottom", // pin saat dasar project mencapai dasar layar
-      end: "+=100%", // selama sertifikat naik setinggi satu layar
-      pin: true,
-      pinSpacing: false, // sertifikat tidak terdorong, ia menimpa
-      invalidateOnRefresh: true,
+    const projectPin = gsap.matchMedia();
+    projectPin.add("(min-width: 768px)", () => {
+      ScrollTrigger.create({
+        trigger: "#project",
+        start: "bottom bottom", // pin saat dasar project mencapai dasar layar
+        end: "+=100%", // selama sertifikat naik setinggi satu layar
+        pin: true,
+        pinSpacing: false, // sertifikat tidak terdorong, ia menimpa
+        invalidateOnRefresh: true,
+      });
     });
   }
 

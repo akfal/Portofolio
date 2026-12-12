@@ -144,7 +144,7 @@
   </head>
   <body class="m-0 min-h-screen bg-white font-sans text-[#111] dark:bg-[#111] dark:text-[#f3f3f3]">
     <!-- NAVBAR -->
-    <header id="site-nav" class="fixed inset-x-0 top-0 z-50 text-white mix-blend-difference transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)]">
+    <header id="site-nav" class="fixed inset-x-0 top-0 z-50 text-white mix-blend-difference transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] px-4 md:px-0">
       <nav class="mx-auto grid w-full max-w-6xl grid-cols-2 items-center py-8 md:grid-cols-[1fr_auto_1fr]">
         <!-- Logo -->
         <a href="#home" class="group flex items-center gap-2 text-xl font-medium tracking-tight">AkfalShamid.</a>
@@ -244,14 +244,14 @@
       <div id="dots-sections" class="relative">
         <div id="grid" class="fixed inset-0 z-0 grid place-content-center touch-pan-y transition-opacity duration-300"></div>
         <section class="pointer-events-none relative z-10 h-screen">
-          <section class="pointer-events-none hero relative z-10 mx-auto flex h-full w-full max-w-6xl flex-col justify-between pb-12 pt-24">
-            <div class="flex justify-between">
-              <h2 class="title type-text text-4xl font-semibold text-white">
+          <section class="pointer-events-none hero relative z-10 mx-auto flex h-full w-full px-4 md:px-0 md:max-w-6xl flex-col justify-between pb-12 pt-24">
+            <div class="flex justify-between order-2 md:order-1">
+              <h2 class="hidden title type-text text-4xl font-semibold text-white md:block">
                 Design &
                 <br />
                 Engineering
               </h2>
-              <p class="type-text max-w-60 text-xl text-gray-300">
+              <p class="hidden type-text max-w-60 text-xl text-gray-300 md:block">
                 Designing with empathy.
                 <br />
                 Building with precision.
@@ -260,18 +260,7 @@
                 I'm Akfal Shamid, a web developer and UI/UX designer. I turn ideas into clean, intuitive interfaces, then build them into websites that feel as good as they look.
               </p>
             </div>
-
-            <h1 id="scramble-text-original" class="pointer-events-none z-10 max-w-160 text-[clamp(28px,5vw,56px)] leading-[1.1] tracking-[-0.02em]">
-              Hello I Design
-              <br />
-              Interface &
-              <span class="text-[#888]">
-                Build
-                <br />
-                them for A website
-              </span>
-            </h1>
-            <h1 class="text-scramble__text wrap-break-word" aria-hidden="true">
+            <h1 class="text-scramble__text wrap-break-word order-1 md:order-2" aria-hidden="true">
               <span id="scramble-text-1" class="block text-[clamp(28px,5vw,56px)] leading-[1.1] tracking-[-0.02em]"></span>
               <span id="scramble-text-2" class="block text-[clamp(28px,5vw,56px)] leading-[1.1] tracking-[-0.02em]"></span>
               <span id="scramble-text-3" class="block text-[clamp(28px,5vw,56px)] leading-[1.1] tracking-[-0.02em]"></span>
@@ -281,9 +270,9 @@
         <section id="about" class="about pointer-events-none relative z-10 min-h-screen py-24">
           <div class="mx-auto w-full max-w-6xl px-6">
             <div class="flex flex-col gap-10 lg:flex-row lg:gap-x-16">
-              <img src="src/img/WhatsApp Image 2023-03-30 at 20.09.39.jpg" class="aspect-square h-56 w-56 shrink-0 object-cover lg:h-72 lg:w-72" alt="" />
+              <img src="src/img/WhatsApp Image 2023-03-30 at 20.09.39.jpg" class="aspect-square h-full w-full md:h-56 md:w-56 shrink-0 object-cover lg:h-72 lg:w-72" alt="" />
               <div class="flex min-w-0 flex-1 flex-col gap-y-8">
-                <p class="text-about text-5xl leading-[1.15] font-medium text-gray-400 2xl:text-5xl">
+                <p class="text-about text-2xl md:text-5xl leading-[1.15] font-medium text-gray-400 2xl:text-5xl">
                   I'm a fresh graduate in Software Engineering with
                   <span class="text-white">1 year of hands-on experience</span>
                   in
@@ -291,7 +280,7 @@
                   and
                   <span class="text-white">UI/UX design.</span>
                 </p>
-                <p class="text-about text-5xl leading-[1.15] font-medium text-gray-400 2xl:text-5xl">
+                <p class="text-about text-2xl md:text-5xl leading-[1.15] font-medium text-gray-400 2xl:text-5xl">
                   I design in
                   <span class="text-white">Figma and build for the web</span>
                   , so I can take a product from the first
@@ -301,43 +290,43 @@
             </div>
           </div>
         </section>
-        <section id="education" class="relative pointer-events-none mx-auto min-h-screen max-w-6xl pb-24 text-white">
+        <section id="education" class="relative pointer-events-none mx-auto min-h-screen max-w-6xl pb-24 text-white px-4 md:px-0">
           <div class="edu-line h-px w-full origin-left bg-white/30"></div>
 
-          <div class="grid grid-cols-[1fr_2fr] gap-x-16 pt-10">
+          <div class="grid grid-cols-1 gap-x-16 gap-y-8 pt-10 md:grid-cols-[1fr_2fr]">
             <!-- kiri -->
-            <div class="edu-in">
+            <div class="edu-in w-full">
               <p class="text-gray-400">[Education]</p>
-              <img src="src/img/logo-upi 1.png" class="mt-8 w-32 grayscale transition duration-500 hover:grayscale-0" alt="Logo Universitas Pendidikan Indonesia" />
+              <img src="src/img/logo-upi 1.png" class="hidden md:block mt-8 w-32 grayscale transition duration-500 hover:grayscale-0" alt="Logo Universitas Pendidikan Indonesia" />
             </div>
 
             <!-- kanan -->
             <div>
-              <h2 class="edu-in text-5xl font-semibold leading-tight">Universitas Pendidikan Indonesia</h2>
-              <p class="edu-in mt-3 text-2xl text-gray-400">Rekayasa Perangkat Lunak</p>
+              <h2 class="edu-in text-3xl font-semibold leading-tight md:text-5xl">Universitas Pendidikan Indonesia</h2>
+              <p class="edu-in mt-2 text-xl text-gray-400 md:mt-3 md:text-2xl">Rekayasa Perangkat Lunak</p>
 
-              <div class="mt-16 flex flex-col">
+              <div class="mt-10 flex flex-col md:mt-16">
                 <!-- IPK -->
-                <div class="edu-row border-t border-white/30 py-8">
-                  <div class="edu-in flex items-end justify-between">
+                <div class="edu-row border-t border-white/30 py-6 md:py-8">
+                  <div class="edu-in flex items-end justify-between gap-4">
                     <p class="text-gray-400">IPK</p>
-                    <p class="edu-gpa text-8xl font-semibold leading-none" data-value="3.68">3.68</p>
+                    <p class="edu-gpa text-6xl font-semibold leading-none sm:text-7xl md:text-8xl" data-value="3.68">3.68</p>
                   </div>
                 </div>
 
                 <!-- Periode -->
-                <div class="edu-row border-t border-white/30 py-8">
-                  <div class="edu-in flex items-end justify-between">
+                <div class="edu-row border-t border-white/30 py-6 md:py-8">
+                  <div class="edu-in flex items-end justify-between gap-4">
                     <p class="text-gray-400">Periode</p>
-                    <p class="text-3xl">Sept 2022 — Oct 2026</p>
+                    <p class="text-right text-xl sm:text-2xl md:text-3xl">Sept 2022 — Oct 2026</p>
                   </div>
                 </div>
 
                 <!-- Skripsi (opsional, ganti dengan judul finalmu) -->
-                <div class="edu-row border-y border-white/30 py-8">
-                  <div class="edu-in flex items-start justify-between gap-x-12">
+                <div class="edu-row border-y border-white/30 py-6 md:py-8">
+                  <div class="edu-in flex flex-col gap-3 md:flex-row md:items-start md:justify-between md:gap-x-12">
                     <p class="shrink-0 text-gray-400">Skripsi</p>
-                    <p class="max-w-md text-right text-xl">Implementasi IndoBERT untuk analisis sentimen opini publik terhadap kebijakan redenominasi</p>
+                    <p class="text-left text-base sm:text-lg md:max-w-md md:text-right md:text-xl">Implementasi IndoBERT untuk analisis sentimen opini publik terhadap kebijakan redenominasi</p>
                   </div>
                 </div>
               </div>
@@ -725,23 +714,26 @@
           </div>
         </div>
       </section>
-      <section id="experience" class="experience relative w-full bg-white pt-32">
-        <h1 class="text-center text-6xl font-semibold text-slate-900">Work Experience</h1>
+      <section id="experience" class="experience relative w-full bg-white px-4 pt-8 md:px-0 md:pt-32">
+        <h1 class="text-center text-2xl font-semibold text-slate-900 md:text-6xl">
+          <span class="md:hidden">Karir Aku</span>
+          <span class="hidden md:inline">Work Experience</span>
+        </h1>
 
-        <div class="relative mx-auto mt-24 max-w-6xl pb-32 text-slate-900">
+        <div class="relative mx-auto mt-10 max-w-6xl pb-20 text-slate-900 md:mt-24 md:pb-32">
           <!-- garis penuh, scroll normal -->
-          <div class="absolute inset-y-0 left-48 w-px bg-slate-950"></div>
+          <div class="absolute inset-y-0 left-3 w-px bg-slate-950 md:left-48"></div>
 
           <!-- baris 1: tinggi wrapper = lama entri menempel -->
-          <div class="relative mb-24 min-h-screen">
-            <div class="sticky top-[36vh]">
-              <div class="absolute left-48 top-1.5 z-10 h-5 w-5 -translate-x-1/2 rounded-full border border-slate-950 bg-white"></div>
+          <div class="relative mb-16 md:mb-24 md:min-h-screen">
+            <div class="md:sticky md:top-[36vh]">
+              <div class="absolute left-3 top-1.5 z-10 h-5 w-5 -translate-x-1/2 rounded-full border border-slate-950 bg-white md:left-48"></div>
 
-              <div class="ml-60 max-w-[50rem]">
-                <p class="text-lg font-medium text-blue-600">September - Desember 2025</p>
-                <h2 class="text-3xl font-medium">UI/UX Designer</h2>
-                <p class="text-lg">Lenna.AI</p>
-                <ul class="max-w-[48rem] list-disc pl-5 font-normal text-slate-500">
+              <div class="ml-8 max-w-[50rem] md:ml-60">
+                <p class="text-sm font-semibold text-blue-600 md:text-lg">September - Desember 2025</p>
+                <h2 class="text-xl font-medium leading-tight md:text-3xl">UI/UX Designer</h2>
+                <p class="text-sm md:text-lg">Lenna.AI</p>
+                <ul class="max-w-[48rem] list-disc pl-5 text-sm font-normal leading-relaxed text-slate-500 md:text-base">
                   <li>Merancang UI aplikasi mobile CRM yang menyatukan chat dari berbagai platform dan manajemen tiket untuk customer service, menghasilkan 80+ screen di Figma.</li>
                   <li>Membangun design system dengan 8+ komponen utama agar tampilan konsisten dan mudah dipakai ulang oleh developer.</li>
                   <li>Menyusun dokumen perancangan lengkap: user flow, site map, architecture diagram, user persona, empathy map, dan user journey, sehingga sekitar 95% rancangan sesuai brief awal.</li>
@@ -754,18 +746,18 @@
           </div>
 
           <!-- baris 2 -->
-          <div class="relative mb-24 min-h-screen">
-            <div class="sticky top-[36vh]">
-              <div class="absolute left-48 top-1.5 z-10 h-5 w-5 -translate-x-1/2 rounded-full border border-slate-950 bg-white"></div>
+          <div class="relative mb-16 md:mb-24 md:min-h-screen">
+            <div class="md:sticky md:top-[36vh]">
+              <div class="absolute left-3 top-1.5 z-10 h-5 w-5 -translate-x-1/2 rounded-full border border-slate-950 bg-white md:left-48"></div>
 
-              <div class="ml-60">
-                <p class="text-lg font-medium text-blue-600">Februari - Juni 2025</p>
-                <h2 class="text-3xl font-medium">Front-end Developer</h2>
-                <p class="text-lg">Gamelab</p>
-                <ul class="list-disc pl-5 font-normal text-slate-500">
+              <div class="ml-8 md:ml-60">
+                <p class="text-sm font-semibold text-blue-600 md:text-lg">Februari - Juni 2025</p>
+                <h2 class="text-xl font-medium leading-tight md:text-3xl">Front-end Developer</h2>
+                <p class="text-sm md:text-lg">Gamelab</p>
+                <ul class="list-disc pl-5 text-sm font-normal leading-relaxed text-slate-500 md:text-base">
                   <li>Selama menjalani program magang selama 4 bulan, saya berhasil menyelesaikan 3 proyek pengembangan website.</li>
                 </ul>
-                <ul class="mt-4 list-disc pl-5">
+                <ul class="mt-4 list-disc pl-5 text-sm leading-relaxed md:text-base">
                   <li class="font-medium text-blue-600">
                     Bee.craft
                     <ul class="list-disc pl-5 font-normal text-slate-500">
@@ -797,54 +789,55 @@
           </div>
         </div>
       </section>
-      <section id="project" class="project relative w-full bg-white pb-40 pt-32 text-slate-950">
+      <section id="project" class="project relative w-full bg-[#ffffff] px-4 pb-20 pt-24 text-slate-950 md:bg-white md:px-0 md:pb-40 md:pt-32">
         <div class="mx-auto max-w-6xl">
           <!-- judul: scroll biasa -->
-          <div class="pj-head mb-24 flex flex-col items-center gap-y-4">
-            <h1 class="text-center text-6xl font-semibold text-slate-900">
+          <div class="pj-head mb-6 flex flex-col items-center gap-y-4 md:mb-24">
+            <h1 class="sr-only text-center text-6xl font-semibold text-slate-900 md:not-sr-only md:block">
               <span class="pj-l inline-block">Project I</span>
               <span class="pj-r inline-block">Made</span>
             </h1>
-            <div class="flex items-center justify-center gap-x-4">
+            <div class="flex items-center justify-center gap-x-2 text-xs text-slate-500 md:gap-x-4 md:text-base">
               <h3 class="pj-l">Web Developer</h3>
+              <span aria-hidden="true">·</span>
               <h3 class="pj-r">UI/UX Designer</h3>
             </div>
           </div>
 
           <!-- daftar project -->
-          <div class="pj-list flex flex-col items-center gap-y-6">
-            <a href="project.html?id=lenna-chat" class="pj-row grid w-full grid-cols-[1fr_auto_1fr] items-center gap-x-8">
-              <div class="pj-info opacity-0">
-                <h2 class="text-4xl font-medium leading-tight">Mobile Apps Lenna Chat</h2>
-                <p class="mt-1 text-slate-500">UI/UX Design</p>
+          <div class="pj-list flex flex-col items-center gap-y-14 md:gap-y-6">
+            <a href="project.html?id=lenna-chat" class="pj-row grid w-full grid-cols-12 items-center gap-x-3 gap-y-3 md:grid-cols-[1fr_auto_1fr] md:gap-x-8">
+              <div class="pj-info order-2 col-span-8 opacity-100 md:order-1 md:col-span-1 md:opacity-0">
+                <h2 class="text-lg font-medium leading-tight md:text-4xl">Mobile Apps Lenna Chat</h2>
+                <p class="mt-1 hidden text-slate-500 md:block">UI/UX Design</p>
               </div>
-              <img src="src/img/thumbnail_lenna.jpg" class="h-72 w-[34rem] object-cover" alt="" />
-              <p class="pj-view flex items-center justify-end gap-x-4 text-4xl font-medium opacity-0">
-                <span class="text-fuchsia-500">→</span>
+              <img src="src/img/thumbnail_lenna.jpg" class="order-1 col-span-12 h-56 w-full rounded-md object-cover md:order-2 md:col-span-1 md:h-72 md:w-[34rem] md:rounded-none" alt="" />
+              <p class="pj-view order-3 col-span-4 flex items-center justify-between gap-x-2 text-xl font-medium opacity-100 md:col-span-1 md:justify-end md:gap-x-4 md:text-4xl md:opacity-0">
+                <span class="text-3xl text-fuchsia-500 md:text-4xl">→</span>
                 View
               </p>
             </a>
 
-            <a href="project.html?id=yayasan-baitush-sholihin" class="pj-row grid w-full grid-cols-[1fr_auto_1fr] items-center gap-x-8">
-              <div class="pj-info opacity-0">
-                <h2 class="text-4xl font-medium leading-tight">Website Yayasan Baitush Sholihin</h2>
-                <p class="mt-1 text-slate-500">Website</p>
+            <a href="project.html?id=yayasan-baitush-sholihin" class="pj-row grid w-full grid-cols-12 items-center gap-x-3 gap-y-3 md:grid-cols-[1fr_auto_1fr] md:gap-x-8">
+              <div class="pj-info order-2 col-span-8 opacity-100 md:order-1 md:col-span-1 md:opacity-0">
+                <h2 class="text-lg font-medium leading-tight md:text-4xl">Website Yayasan Baitush Sholihin</h2>
+                <p class="mt-1 hidden text-slate-500 md:block">Website</p>
               </div>
-              <img src="src/img/thumbnail_bs.jpeg" class="h-72 w-[34rem] object-cover" alt="" />
-              <p class="pj-view flex items-center justify-end gap-x-4 text-4xl font-medium opacity-0">
-                <span class="text-fuchsia-500">→</span>
+              <img src="src/img/thumbnail_bs.jpeg" class="order-1 col-span-12 h-56 w-full rounded-md object-cover md:order-2 md:col-span-1 md:h-72 md:w-[34rem] md:rounded-none" alt="" />
+              <p class="pj-view order-3 col-span-4 flex items-center justify-between gap-x-2 text-xl font-medium opacity-100 md:col-span-1 md:justify-end md:gap-x-4 md:text-4xl md:opacity-0">
+                <span class="text-3xl text-fuchsia-500 md:text-4xl">→</span>
                 View
               </p>
             </a>
 
-            <a href="project.html?id=beecraft" class="pj-row grid w-full grid-cols-[1fr_auto_1fr] items-center gap-x-8">
-              <div class="pj-info opacity-0">
-                <h2 class="text-4xl font-medium leading-tight">Website Bee.craft</h2>
-                <p class="mt-1 text-slate-500">Website</p>
+            <a href="project.html?id=beecraft" class="pj-row grid w-full grid-cols-12 items-center gap-x-3 gap-y-3 md:grid-cols-[1fr_auto_1fr] md:gap-x-8">
+              <div class="pj-info order-2 col-span-8 opacity-100 md:order-1 md:col-span-1 md:opacity-0">
+                <h2 class="text-lg font-medium leading-tight md:text-4xl">Website Bee.craft</h2>
+                <p class="mt-1 hidden text-slate-500 md:block">Website</p>
               </div>
-              <img src="src/img/thumbnail_cf.jpeg" class="h-72 w-[34rem] object-cover" alt="" />
-              <p class="pj-view flex items-center justify-end gap-x-4 text-4xl font-medium opacity-0">
-                <span class="text-fuchsia-500">→</span>
+              <img src="src/img/thumbnail_cf.jpeg" class="order-1 col-span-12 h-56 w-full rounded-md object-cover md:order-2 md:col-span-1 md:h-72 md:w-[34rem] md:rounded-none" alt="" />
+              <p class="pj-view order-3 col-span-4 flex items-center justify-between gap-x-2 text-xl font-medium opacity-100 md:col-span-1 md:justify-end md:gap-x-4 md:text-4xl md:opacity-0">
+                <span class="text-3xl text-fuchsia-500 md:text-4xl">→</span>
                 View
               </p>
             </a>
@@ -852,136 +845,144 @@
         </div>
       </section>
       <div class="h-32 bg-white"></div>
-      <section id="sertifikat" class="sertifikat relative z-10 min-h-screen w-full bg-[#111] pb-32 pt-48 shadow-[0_-30px_60px_rgba(0,0,0,0.35)]">
-        <div class="mx-auto flex max-w-6xl flex-col gap-y-8 text-white">
-          <h1 class="cert-row border-b-2 border-white pb-6 text-6xl font-medium">Sertifikat</h1>
+      <section id="sertifikat" class="sertifikat relative z-10 min-h-screen w-full bg-[#111] pb-16 pt-24 shadow-[0_-30px_60px_rgba(0,0,0,0.35)] md:pb-20 md:pt-32 xl:pb-32 xl:pt-48">
+        <div class="mx-auto flex max-w-6xl flex-col gap-y-6 px-4 text-white md:gap-y-8 xl:px-0">
+          <h1 class="cert-row border-b-2 border-white pb-6 text-3xl font-medium md:text-5xl xl:text-6xl">Sertifikat</h1>
 
           <div class="flex w-full flex-col gap-y-6">
             <a
               href="src/pdf/Sertifikat-146544.pdf"
               target="_blank"
               rel="noopener"
-              class="cert-row flex min-h-16 cursor-pointer items-center justify-between gap-x-6 border-b-2 border-white pb-4"
+              class="cert-row grid min-h-16 w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 border-b-2 border-white pb-4 md:gap-x-8 xl:flex xl:justify-between xl:gap-x-6"
               aria-label="Lihat sertifikat E-Course Belajar Fullstack Web Programing with AI"
             >
-              <h2 class="w-120">E-Course Belajar Fullstack Web Programing with AI.</h2>
-              <p class="w-35">EduWork</p>
-              <p class="w-40">Fullstack Developer</p>
-              <p class="w-35 text-end">26/11/2026</p>
+              <div class="min-w-0 xl:contents">
+                <p class="text-sm md:text-base xl:order-2 xl:w-35">EduWork</p>
+                <h2 class="mt-1 text-base font-medium leading-snug md:text-lg xl:order-1 xl:mt-0 xl:w-120 xl:text-base xl:font-normal">E-Course Belajar Fullstack Web Programing with AI.</h2>
+                <p class="mt-1 text-sm md:text-base xl:order-3 xl:mt-0 xl:w-40">Fullstack Developer</p>
+              </div>
+              <p class="whitespace-nowrap text-right text-sm md:text-base xl:order-4 xl:w-35 xl:text-end">26/11/2026</p>
             </a>
 
             <a
               href="src/pdf/Sertifikat Kompetensi_Coursera Q988IO0VQ1NM.pdf"
               target="_blank"
               rel="noopener"
-              class="cert-row flex min-h-16 cursor-pointer items-center justify-between gap-x-6 border-b-2 border-white pb-4"
+              class="cert-row grid min-h-16 w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 border-b-2 border-white pb-4 md:gap-x-8 xl:flex xl:justify-between xl:gap-x-6"
               aria-label="Lihat sertifikat Microsoft Excel: learn with Projects"
             >
-              <h2 class="w-120">Microsoft Excel: learn with Projects</h2>
-              <p class="w-35">Coursera</p>
-              <p class="w-40">Microsoft Excel</p>
-              <p class="w-35 text-end">01/08/2025</p>
+              <div class="min-w-0 xl:contents">
+                <p class="text-sm md:text-base xl:order-2 xl:w-35">Coursera</p>
+                <h2 class="mt-1 text-base font-medium leading-snug md:text-lg xl:order-1 xl:mt-0 xl:w-120 xl:text-base xl:font-normal">Microsoft Excel: learn with Projects</h2>
+                <p class="mt-1 text-sm md:text-base xl:order-3 xl:mt-0 xl:w-40">Microsoft Excel</p>
+              </div>
+              <p class="whitespace-nowrap text-right text-sm md:text-base xl:order-4 xl:w-35 xl:text-end">01/08/2025</p>
             </a>
 
             <a
               href="src/pdf/complete-ui-designervisual-design-prototype-usability-tes-akfal-shamid.pdf"
               target="_blank"
               rel="noopener"
-              class="cert-row flex min-h-16 cursor-pointer items-center justify-between gap-x-6 border-b-2 border-white pb-4"
+              class="cert-row grid min-h-16 w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 border-b-2 border-white pb-4 md:gap-x-8 xl:flex xl:justify-between xl:gap-x-6"
               aria-label="Lihat sertifikat Complete UI Designer"
             >
-              <h2 class="w-120">Complete UI Designer: Visual Design, Prototype, Usability Test</h2>
-              <p class="w-35">Build With Angga</p>
-              <p class="w-40">UI/UX Design</p>
-              <p class="w-35 text-end">06/09/2025</p>
+              <div class="min-w-0 xl:contents">
+                <p class="text-sm md:text-base xl:order-2 xl:w-35">Build With Angga</p>
+                <h2 class="mt-1 text-base font-medium leading-snug md:text-lg xl:order-1 xl:mt-0 xl:w-120 xl:text-base xl:font-normal">Complete UI Designer: Visual Design, Prototype, Usability Test</h2>
+                <p class="mt-1 text-sm md:text-base xl:order-3 xl:mt-0 xl:w-40">UI/UX Design</p>
+              </div>
+              <p class="whitespace-nowrap text-right text-sm md:text-base xl:order-4 xl:w-35 xl:text-end">06/09/2025</p>
             </a>
 
             <a
               href="src/pdf/Sertifikat kelas Belajar ReactJS dalam program Kelas Online CODEPOLITAN..pdf"
               target="_blank"
               rel="noopener"
-              class="cert-row flex min-h-16 cursor-pointer items-center justify-between gap-x-6 border-b-2 border-white pb-4"
+              class="cert-row grid min-h-16 w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 border-b-2 border-white pb-4 md:gap-x-8 xl:flex xl:justify-between xl:gap-x-6"
               aria-label="Lihat sertifikat Belajar ReactJS dalam program Kelas Online Codepolitan"
             >
-              <h2 class="w-120">Belajar ReactJS dalam program Kelas Online CODEPOLITAN.</h2>
-              <p class="w-35">Codepolitan</p>
-              <p class="w-40">Frontend Developer</p>
-              <p class="w-35 text-end">14/07/2025</p>
+              <div class="min-w-0 xl:contents">
+                <p class="text-sm md:text-base xl:order-2 xl:w-35">Codepolitan</p>
+                <h2 class="mt-1 text-base font-medium leading-snug md:text-lg xl:order-1 xl:mt-0 xl:w-120 xl:text-base xl:font-normal">Belajar ReactJS dalam program Kelas Online CODEPOLITAN.</h2>
+                <p class="mt-1 text-sm md:text-base xl:order-3 xl:mt-0 xl:w-40">Frontend Developer</p>
+              </div>
+              <p class="whitespace-nowrap text-right text-sm md:text-base xl:order-4 xl:w-35 xl:text-end">14/07/2025</p>
             </a>
           </div>
         </div>
       </section>
-      <section id="contact" class="work relative w-full bg-[#111] px-6 pb-24 pt-64 text-white">
-        <div class="contact-content mx-auto flex w-full max-w-6xl justify-between">
-          <div class="flex w-full flex-col gap-y-2">
-            <p>[Connect]</p>
-            <h1 class="text-4xl font-medium">Let's get in Touch</h1>
+      <section id="contact" class="work relative w-full bg-[#111] px-4 pb-16 pt-20 text-white md:px-6 md:pb-24 md:pt-64">
+        <div class="contact-content mx-auto flex w-full max-w-6xl flex-col gap-y-10 md:flex-row md:justify-between md:gap-x-12">
+          <div class="flex w-full flex-col gap-y-2 md:w-2/5">
+            <p class="text-xs md:text-base">[Connect]</p>
+            <h1 class="text-[1.75rem] font-medium leading-tight md:text-4xl">Let's get in Touch</h1>
           </div>
-          <div class="grid w-full grid-cols-2 gap-4">
+          <div class="grid w-full grid-cols-2 gap-x-5 gap-y-8 md:w-3/5 md:gap-x-8 md:gap-y-10">
             <div class="flex flex-col">
               <a href="https://www.linkedin.com/in/akfal-shamid/" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">LinkedIn</h1>
+                  <h1 class="text-sm font-medium md:text-xl">LinkedIn</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>/in/AkfalShamid</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">/in/AkfalShamid</p>
               </a>
             </div>
             <div class="flex flex-col">
               <a href="https://drive.google.com/file/d/15nyYnDjxCFqHa0r8QmIcBRVqe3n_9TUH/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">Resume</h1>
+                  <h1 class="text-sm font-medium md:text-xl">Resume</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>Download Here</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">Download Here</p>
               </a>
             </div>
             <div class="flex flex-col">
               <a href="mailto:akfaltara@gmail.com?subject=Kontak%20dari%20Portofolio" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">Email</h1>
+                  <h1 class="text-sm font-medium md:text-xl">Email</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>akfaltara@gmail.com</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">akfaltara@gmail.com</p>
               </a>
             </div>
             <div class="flex flex-col">
               <a href="https://wa.me/6285603766775" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">Whatsapp</h1>
+                  <h1 class="text-sm font-medium md:text-xl">Whatsapp</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>+62 8560 3766 775</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">+62 8560 3766 775</p>
               </a>
             </div>
             <div class="flex flex-col">
               <a href="https://www.instagram.com/akfalshamidy/" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">Instagram</h1>
+                  <h1 class="text-sm font-medium md:text-xl">Instagram</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>@akfalshamidy</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">@akfalshamidy</p>
               </a>
             </div>
             <div class="flex flex-col">
               <a href="https://github.com/AkfalSY" target="_blank" rel="noopener noreferrer">
                 <div class="contact-link-title">
-                  <h1 class="text-xl font-medium">Github</h1>
+                  <h1 class="text-sm font-medium md:text-xl">Github</h1>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                     <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
                   </svg>
                 </div>
-                <p>github.com/akfal</p>
+                <p class="mt-1 max-w-full break-words text-xs md:mt-0 md:text-base">github.com/akfal</p>
               </a>
             </div>
           </div>
@@ -990,7 +991,7 @@
 
       <!-- footer reveal: taruh paling akhir, setelah semua section -->
       <footer id="footer" class="relative h-[40vh] w-full [clip-path:inset(0)]">
-        <div class="footer-inner fixed inset-x-0 bottom-0 h-[40vh]">
+        <div class="footer-inner fixed inset-x-0 bottom-0 h-[28vh] md:h-[40vh]">
           <img src="https://images.unsplash.com/photo-1595434971780-79d5c20c5090?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="absolute inset-0 h-full w-full object-cover" alt="" />
           <div class="relative z-10 p-8 text-white">
             <p>Built from scratch in HTML, CSS and JavaScript, with GSAP.</p>
