@@ -1,7 +1,48 @@
+const nav = document.getElementById("site-nav");
+const overlay = document.getElementById("menu-overlay");
+const btn = document.getElementById("menu-btn");
+const label = document.getElementById("menu-label");
+const bar1 = document.getElementById("bar1");
+const bar2 = document.getElementById("bar2");
+
+// Jam live WIB
+const clock = document.getElementById("clock");
+const tick = () =>
+  (clock.textContent = new Date().toLocaleTimeString("en-GB", {
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZone: "Asia/Jakarta",
+  }));
+tick();
+setInterval(tick, 30000);
+
+// Toggle menu mobile
+function toggleMenu(open) {
+  overlay.dataset.open = open;
+  label.textContent = open ? "Close" : "Menu";
+  bar1.style.transform = open ? "translateY(5.5px) rotate(45deg)" : "";
+  bar2.style.transform = open ? "translateY(-5.5px) rotate(-45deg)" : "";
+  document.body.style.overflow = open ? "hidden" : "";
+}
+btn.addEventListener("click", () => toggleMenu(overlay.dataset.open !== "true"));
+document.querySelectorAll(".mobile-link").forEach((a) => a.addEventListener("click", () => toggleMenu(false)));
+
+// Hide saat scroll turun, show saat scroll naik
+let lastY = scrollY;
+addEventListener(
+  "scroll",
+  () => {
+    if (overlay && overlay.dataset.open === "true") return;
+    nav.style.transform = scrollY > lastY && scrollY > 120 ? "translateY(-100%)" : "translateY(0)";
+    lastY = scrollY;
+  },
+  { passive: true },
+);
+
 gsap.registerPlugin(ScrollTrigger, SplitText, ScrambleTextPlugin);
 
 const text = (value, fallback = "") => (typeof value === "string" && value.trim() ? value : fallback);
-const image = (value, fallback = "src/img/Desktop .png") => text(value, fallback);
+const image = (value, fallback = "src/img/thumbnail_lenna.jpg") => text(value, fallback);
 
 async function loadProject() {
   try {

@@ -143,15 +143,103 @@
     </style>
   </head>
   <body class="m-0 min-h-screen bg-white font-sans text-[#111] dark:bg-[#111] dark:text-[#f3f3f3]">
-    <nav id="site-nav" class="fixed inset-x-0 top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between py-8 mix-blend-difference">
-      <h1 class="text-xl font-medium">AkfalShamid.</h1>
-      <ul class="flex items-center justify-end gap-x-16">
-        <li class="text-xl font-reguler"><a href="index.html">Home</a></li>
-        <li class="text-xl font-reguler"><a href="">About</a></li>
-        <li class="text-xl font-reguler"><a href="">Work</a></li>
-        <li class="text-xl font-reguler"><a href="">Contact</a></li>
+    <!-- NAVBAR -->
+    <header id="site-nav" class="fixed inset-x-0 top-0 z-50 text-white mix-blend-difference transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)]">
+      <nav class="mx-auto grid w-full max-w-6xl grid-cols-2 items-center py-8 md:grid-cols-[1fr_auto_1fr]">
+        <!-- Logo -->
+        <a href="#home" class="group flex items-center gap-2 text-xl font-medium tracking-tight">AkfalShamid.</a>
+
+        <!-- Badge tengah -->
+        <div class="hidden items-center gap-3 rounded-full border border-white/30 px-4 py-2 text-xs uppercase tracking-widest md:flex">
+          <span class="relative flex size-2">
+            <span class="absolute inline-flex size-full animate-ping rounded-full bg-white opacity-75"></span>
+            <span class="relative inline-flex size-2 rounded-full bg-white"></span>
+          </span>
+          Available for work
+          <span class="h-3 w-px bg-white/40"></span>
+          <span id="clock" class="tabular-nums">--:--</span>
+          WIB
+        </div>
+
+        <!-- Link desktop -->
+        <ul class="hidden items-center justify-end gap-x-10 md:flex">
+          <li>
+            <a href="#home" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">01</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Home</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">02</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">About</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#work" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">03</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Work</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Work</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">04</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Contact</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Contact</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Tombol menu mobile -->
+        <button id="menu-btn" class="ml-auto flex items-center gap-3 text-sm uppercase tracking-widest md:hidden" aria-label="Toggle menu">
+          <span id="menu-label">Menu</span>
+          <span class="grid size-10 place-items-center rounded-full border border-white/60">
+            <span class="relative block h-3 w-4">
+              <span id="bar1" class="absolute left-0 top-0 h-px w-full bg-white transition-all duration-300"></span>
+              <span id="bar2" class="absolute bottom-0 left-0 h-px w-full bg-white transition-all duration-300"></span>
+            </span>
+          </span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- OVERLAY MENU (di luar header supaya tidak ikut blend) -->
+    <div
+      id="menu-overlay"
+      data-open="false"
+      class="pointer-events-none fixed inset-0 z-40 flex flex-col justify-center bg-neutral-950 px-8 text-white [clip-path:circle(0%_at_100%_0%)] transition-[clip-path] duration-700 ease-[cubic-bezier(.76,0,.24,1)] data-[open=true]:pointer-events-auto data-[open=true]:[clip-path:circle(150%_at_100%_0%)]"
+    >
+      <ul class="space-y-2 text-6xl font-medium tracking-tight">
+        <li>
+          <a href="index.html" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">01</sup>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">02</sup>
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#work" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">03</sup>
+            Work
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">04</sup>
+            Contact
+          </a>
+        </li>
       </ul>
-    </nav>
+      <p class="absolute bottom-8 left-8 text-xs uppercase tracking-widest opacity-50">Bandung, Indonesia</p>
+    </div>
     <main class="relative min-h-screen">
       <div id="dots-sections" class="relative">
         <div id="grid" class="fixed inset-0 z-0 grid place-content-center touch-pan-y transition-opacity duration-300"></div>
@@ -190,7 +278,7 @@
             </h1>
           </section>
         </section>
-        <section class="about pointer-events-none relative z-10 min-h-screen py-24">
+        <section id="about" class="about pointer-events-none relative z-10 min-h-screen py-24">
           <div class="mx-auto w-full max-w-6xl px-6">
             <div class="flex flex-col gap-10 lg:flex-row lg:gap-x-16">
               <img src="src/img/WhatsApp Image 2023-03-30 at 20.09.39.jpg" class="aspect-square h-56 w-56 shrink-0 object-cover lg:h-72 lg:w-72" alt="" />

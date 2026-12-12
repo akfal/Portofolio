@@ -19,18 +19,119 @@
         text-transform: uppercase;
         color: rgba(255, 255, 255);
       }
+      .contact-content a {
+        display: block;
+      }
+      .contact-link-title {
+        display: flex;
+        align-items: center;
+        gap: 0.45em;
+      }
+      .contact-link-title svg {
+        width: 1.15em;
+        height: 1.15em;
+        flex: none;
+        opacity: 0;
+        transform: translate(-0.18em, 0.18em);
+        transition:
+          opacity 0.2s ease,
+          transform 0.2s ease;
+      }
+      .contact-content a:hover .contact-link-title svg,
+      .contact-content a:focus-visible .contact-link-title svg {
+        opacity: 1;
+        transform: translate(0, 0);
+      }
+      .contact-content a p {
+        position: relative;
+        width: fit-content;
+      }
+      .contact-content a p::after {
+        position: absolute;
+        right: 0;
+        bottom: -0.12em;
+        left: 0;
+        height: 1px;
+        background: currentColor;
+        content: "";
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.35s ease;
+      }
+      .contact-content a:hover p::after,
+      .contact-content a:focus-visible p::after {
+        transform: scaleX(1);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .contact-link-title svg,
+        .contact-content a p::after {
+          transition: none;
+        }
+      }
     </style>
   </head>
   <body class="bg-[#111]">
-    <nav id="site-nav" class="fixed inset-x-0 top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between py-8 text-white">
-      <h1 class="text-xl font-medium">AkfalShamid.</h1>
-      <ul class="flex items-center justify-end gap-x-16">
-        <li class="text-xl font-reguler"><a href="index.html">Home</a></li>
-        <li class="text-xl font-reguler"><a href="">About</a></li>
-        <li class="text-xl font-reguler"><a href="">Work</a></li>
-        <li class="text-xl font-reguler"><a href="">Contact</a></li>
-      </ul>
-    </nav>
+    <header id="site-nav" class="fixed inset-x-0 top-0 z-50 text-white mix-blend-difference transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)]">
+      <nav class="mx-auto grid w-full max-w-6xl grid-cols-2 items-center py-8 md:grid-cols-[1fr_auto_1fr]">
+        <!-- Logo -->
+        <a href="#home" class="group flex items-center gap-2 text-xl font-medium tracking-tight">AkfalShamid.</a>
+
+        <!-- Badge tengah -->
+        <div class="hidden items-center gap-3 rounded-full border border-white/30 px-4 py-2 text-xs uppercase tracking-widest md:flex">
+          <span class="relative flex size-2">
+            <span class="absolute inline-flex size-full animate-ping rounded-full bg-white opacity-75"></span>
+            <span class="relative inline-flex size-2 rounded-full bg-white"></span>
+          </span>
+          Available for work
+          <span class="h-3 w-px bg-white/40"></span>
+          <span id="clock" class="tabular-nums">--:--</span>
+          WIB
+        </div>
+
+        <!-- Link desktop -->
+        <ul class="hidden items-center justify-end gap-x-10 md:flex">
+          <li>
+            <a href="index.html" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">01</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Home</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">02</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">About</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#work" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">03</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Work</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Work</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="group relative flex h-7 items-center overflow-hidden text-lg">
+              <sup class="mr-1 text-[10px] opacity-60">04</sup>
+              <span class="block transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:-translate-y-full">Contact</span>
+              <span class="absolute left-[1.1rem] top-0 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.76,0,.24,1)] group-hover:translate-y-0">Contact</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Tombol menu mobile -->
+        <button id="menu-btn" class="ml-auto flex items-center gap-3 text-sm uppercase tracking-widest md:hidden" aria-label="Toggle menu">
+          <span id="menu-label">Menu</span>
+          <span class="grid size-10 place-items-center rounded-full border border-white/60">
+            <span class="relative block h-3 w-4">
+              <span id="bar1" class="absolute left-0 top-0 h-px w-full bg-white transition-all duration-300"></span>
+              <span id="bar2" class="absolute bottom-0 left-0 h-px w-full bg-white transition-all duration-300"></span>
+            </span>
+          </span>
+        </button>
+      </nav>
+    </header>
     <section id="project-hero" class="tech relative mx-auto h-screen w-full overflow-hidden">
       <div class="tp-inner flex h-full flex-col items-center justify-between pb-12 pt-24">
         <div class="tp-fade role-outline flex w-full flex-col justify-center overflow-hidden text-center text-white">
@@ -44,7 +145,7 @@
           </div>
         </div>
 
-        <img id="hero-image" src="src/img/Desktop .png" class="tp-img relative z-10 mx-auto w-100" alt="Mobile Apps Lenna Chat" />
+        <img id="hero-image" src="src/img/thumbnail_lenna.jpg" class="tp-img relative z-10 mx-auto w-100" alt="Mobile Apps Lenna Chat" />
 
         <div class="tp-fade flex flex-col items-center text-white">
           <h1 id="hero-title">Mobile Apps Lenna Chat</h1>
@@ -81,12 +182,12 @@
           </div>
         </div>
         <div class="mx-auto flex w-full flex-col gap-6">
-          <img id="gallery-top" src="src/img/Desktop .png" class="js-top aspect-video w-full rounded-lg border border-black/10 object-cover" alt="" />
+          <img id="gallery-top" src="src/img/thumbnail_lenna.jpg" class="js-top aspect-video w-full rounded-lg border border-black/10 object-cover" alt="" />
 
           <div id="galeri" class="grid h-120 grid-cols-2 grid-rows-2 gap-6">
-            <img id="gallery-left-1" src="src/img/Desktop .png" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
-            <img id="gallery-right" src="src/img/Desktop .png" class="js-right row-span-2 h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
-            <img id="gallery-left-2" src="src/img/Desktop .png" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+            <img id="gallery-left-1" src="src/img/thumbnail_lenna.jpg" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+            <img id="gallery-right" src="src/img/thumbnail_lenna.jpg" class="js-right row-span-2 h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
+            <img id="gallery-left-2" src="src/img/thumbnail_lenna.jpg" class="js-left h-full w-full rounded-lg border border-black/10 object-cover" alt="" />
           </div>
         </div>
         <div class="w-full h-px bg-gray-400"></div>
@@ -163,28 +264,70 @@
         </div>
         <div class="grid w-full grid-cols-2 gap-4">
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">LinkedIn</h1>
-            <p>/in/AkfalShamid</p>
+            <a href="https://www.linkedin.com/in/akfal-shamid/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">LinkedIn</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>/in/AkfalShamid</p>
+            </a>
           </div>
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">Resume</h1>
-            <p>Download Here</p>
+            <a href="https://drive.google.com/file/d/15nyYnDjxCFqHa0r8QmIcBRVqe3n_9TUH/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">Resume</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>Download Here</p>
+            </a>
           </div>
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">Email</h1>
-            <p>akfaltara@gmail.com</p>
+            <a href="mailto:akfaltara@gmail.com?subject=Kontak%20dari%20Portofolio" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">Email</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>akfaltara@gmail.com</p>
+            </a>
           </div>
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">Whatsapp</h1>
-            <p>+62 8560 3766 775</p>
+            <a href="https://wa.me/6285603766775" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">Whatsapp</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>+62 8560 3766 775</p>
+            </a>
           </div>
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">Instagram</h1>
-            <p>@akfalshamidy</p>
+            <a href="https://www.instagram.com/akfalshamidy/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">Instagram</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>@akfalshamidy</p>
+            </a>
           </div>
           <div class="flex flex-col">
-            <h1 class="text-xl font-medium">Github</h1>
-            <p>github.com/akfal</p>
+            <a href="https://github.com/AkfalSY" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-title">
+                <h1 class="text-xl font-medium">Github</h1>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M17 7L7 17M17 16V7H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" />
+                </svg>
+              </div>
+              <p>github.com/akfal</p>
+            </a>
           </div>
         </div>
       </div>

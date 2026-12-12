@@ -4,6 +4,47 @@ const lenis = new Lenis({
   smoothWheel: true,
 });
 
+const nav = document.getElementById("site-nav");
+const overlay = document.getElementById("menu-overlay");
+const btn = document.getElementById("menu-btn");
+const label = document.getElementById("menu-label");
+const bar1 = document.getElementById("bar1");
+const bar2 = document.getElementById("bar2");
+
+// Jam live WIB
+const clock = document.getElementById("clock");
+const tick = () =>
+  (clock.textContent = new Date().toLocaleTimeString("en-GB", {
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZone: "Asia/Jakarta",
+  }));
+tick();
+setInterval(tick, 30000);
+
+// Toggle menu mobile
+function toggleMenu(open) {
+  overlay.dataset.open = open;
+  label.textContent = open ? "Close" : "Menu";
+  bar1.style.transform = open ? "translateY(5.5px) rotate(45deg)" : "";
+  bar2.style.transform = open ? "translateY(-5.5px) rotate(-45deg)" : "";
+  document.body.style.overflow = open ? "hidden" : "";
+}
+btn.addEventListener("click", () => toggleMenu(overlay.dataset.open !== "true"));
+document.querySelectorAll(".mobile-link").forEach((a) => a.addEventListener("click", () => toggleMenu(false)));
+
+// Hide saat scroll turun, show saat scroll naik
+let lastY = scrollY;
+addEventListener(
+  "scroll",
+  () => {
+    if (overlay.dataset.open === "true") return;
+    nav.style.transform = scrollY > lastY && scrollY > 120 ? "translateY(-100%)" : "translateY(0)";
+    lastY = scrollY;
+  },
+  { passive: true },
+);
+
 gsap.registerPlugin(ScrollTrigger, SplitText, ScrambleTextPlugin);
 
 // sinkronkan Lenis dengan ScrollTrigger
@@ -503,7 +544,6 @@ document.fonts.ready.then(() => {
 
       gsap.set(row.querySelector(".pj-info"), { opacity: t, x: -(1 - t) * 40 });
       gsap.set(row.querySelector(".pj-view"), { opacity: t, x: (1 - t) * 40 });
-
     });
   };
 
@@ -556,12 +596,7 @@ const certificatePreview = document.querySelector("#certificate-preview");
 const certificatePreviewFrame = certificatePreview?.querySelector("iframe");
 const certificateLinks = document.querySelectorAll("#sertifikat a.cert-row[href$='.pdf']");
 
-if (
-  certificatePreview &&
-  certificatePreviewFrame &&
-  certificateLinks.length &&
-  window.matchMedia("(hover: hover) and (pointer: fine)").matches
-) {
+if (certificatePreview && certificatePreviewFrame && certificateLinks.length && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
   let previewVersion = 0;
   const moveX = gsap.quickTo(certificatePreview, "x", { duration: 0.3, ease: "power3.out" });
   const moveY = gsap.quickTo(certificatePreview, "y", { duration: 0.3, ease: "power3.out" });
