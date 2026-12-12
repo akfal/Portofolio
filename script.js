@@ -58,6 +58,7 @@ gsap.ticker.lagSmoothing(0);
 // bg dots
 const GAP = 48,
   RADIUS = 150;
+const supportsGridHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 const COLORS = ["#ec4899", "#3b82f6", "#f59e0b", "#10b981", "#8b5cf6", "#ef4444", "#06b6d4", "#facc15"];
 const SHAPES = [
   "h-[22px] w-[22px] rounded-full",
@@ -73,46 +74,47 @@ let DOT = "#c9c9c9";
 function build() {
   grid.innerHTML = "";
   items = [];
-  const cols = Math.max(1, Math.floor(grid.clientWidth / GAP));
-  const rows = Math.max(1, Math.floor(grid.clientHeight / GAP));
-  grid.style.gridTemplateColumns = `repeat(${cols}, ${GAP}px)`;
-  grid.style.gridAutoRows = GAP + "px";
+  const gap = supportsGridHover ? GAP : 64;
+  const cols = Math.max(1, Math.floor(grid.clientWidth / gap));
+  const rows = Math.max(1, Math.floor(grid.clientHeight / gap));
+  grid.style.gridTemplateColumns = `repeat(${cols}, ${gap}px)`;
+  grid.style.gridAutoRows = gap + "px";
   for (let i = 0; i < cols * rows; i++) {
     const cell = document.createElement("div");
     cell.className = "cell";
     const el = document.createElement("div");
-    el.className = "s bg-[var(--dot)] will-change-transform " + SHAPES[Math.floor(Math.random() * SHAPES.length)];
-    gsap.set(el, { scaleX: 0.22, scaleY: 0.22 });
+    const color = COLORS[Math.floor(Math.random() * COLORS.length)];
+    el.className = "s " + SHAPES[Math.floor(Math.random() * SHAPES.length)];
+    if (supportsGridHover) {
+      el.classList.add("bg-[var(--dot)]", "will-change-transform");
+      gsap.set(el, { scaleX: 0.22, scaleY: 0.22 });
+    } else {
+      el.style.backgroundColor = color;
+      el.style.transform = "scale(0.28)";
+    }
     cell.appendChild(el);
     grid.appendChild(cell);
-    items.push({
+    const item = {
       el,
-      color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      color,
       cell,
       x: 0,
       y: 0,
-      scaleX: gsap.quickTo(el, "scaleX", {
-        duration: 0.45,
-        ease: "power3.out",
-      }),
-      scaleY: gsap.quickTo(el, "scaleY", {
-        duration: 0.45,
-        ease: "power3.out",
-      }),
-      rot: gsap.quickTo(el, "rotation", {
-        duration: 0.6,
-        ease: "power3.out",
-      }),
       p: { v: 0 },
-    });
-    const it = items[items.length - 1];
-    it.mix = gsap.quickTo(it.p, "v", {
-      duration: 0.35,
-      ease: "none",
-      onUpdate: () => {
-        it.el.style.backgroundColor = gsap.utils.interpolate(DOT, it.color, it.p.v);
-      },
-    });
+    };
+    if (supportsGridHover) {
+      item.scaleX = gsap.quickTo(el, "scaleX", { duration: 0.45, ease: "power3.out" });
+      item.scaleY = gsap.quickTo(el, "scaleY", { duration: 0.45, ease: "power3.out" });
+      item.rot = gsap.quickTo(el, "rotation", { duration: 0.6, ease: "power3.out" });
+      item.mix = gsap.quickTo(item.p, "v", {
+        duration: 0.35,
+        ease: "none",
+        onUpdate: () => {
+          el.style.backgroundColor = gsap.utils.interpolate(DOT, color, item.p.v);
+        },
+      });
+    }
+    items.push(item);
   }
   measure();
 }
@@ -162,22 +164,28 @@ function reset() {
 }
 
 if (grid) {
-  grid.addEventListener("pointermove", (e) => react(e.clientX, e.clientY));
-  grid.addEventListener("pointerleave", reset);
+  if (supportsGridHover) {
+    grid.addEventListener("pointermove", (e) => react(e.clientX, e.clientY));
+    grid.addEventListener("pointerleave", reset);
+  } else {
+    grid.style.pointerEvents = "none";
+  }
   window.addEventListener("resize", () => {
     clearTimeout(window._t);
     window._t = setTimeout(build, 150);
   });
 
   build();
-  gsap.from(
-    items.map((i) => i.cell),
-    {
-      opacity: 0,
-      duration: 0.6,
-      stagger: { amount: 1, from: "center", grid: "auto" },
-    },
-  );
+  if (supportsGridHover) {
+    gsap.from(
+      items.map((i) => i.cell),
+      {
+        opacity: 0,
+        duration: 0.6,
+        stagger: { amount: 1, from: "center", grid: "auto" },
+      },
+    );
+  }
 }
 const dotsSections = document.getElementById("dots-sections");
 function updateDotsVisibility() {
@@ -185,7 +193,7 @@ function updateDotsVisibility() {
   const bounds = dotsSections.getBoundingClientRect();
   const visible = bounds.bottom > 0 && bounds.top < window.innerHeight;
   grid.style.opacity = visible ? "1" : "0";
-  grid.style.pointerEvents = visible ? "auto" : "none";
+  grid.style.pointerEvents = supportsGridHover && visible ? "auto" : "none";
 }
 window.addEventListener("scroll", updateDotsVisibility, { passive: true });
 window.addEventListener("resize", updateDotsVisibility);
