@@ -551,6 +551,58 @@ document.fonts.ready.then(() => {
   });
 });
 
+// Certificate PDF hover preview
+const certificatePreview = document.querySelector("#certificate-preview");
+const certificatePreviewFrame = certificatePreview?.querySelector("iframe");
+const certificateLinks = document.querySelectorAll("#sertifikat a.cert-row[href$='.pdf']");
+
+if (
+  certificatePreview &&
+  certificatePreviewFrame &&
+  certificateLinks.length &&
+  window.matchMedia("(hover: hover) and (pointer: fine)").matches
+) {
+  let previewVersion = 0;
+  const moveX = gsap.quickTo(certificatePreview, "x", { duration: 0.3, ease: "power3.out" });
+  const moveY = gsap.quickTo(certificatePreview, "y", { duration: 0.3, ease: "power3.out" });
+
+  const positionPreview = (event) => {
+    const { width, height } = certificatePreview.getBoundingClientRect();
+    let x = event.clientX + 24;
+    let y = event.clientY + 24;
+
+    if (x + width > window.innerWidth - 12) x = event.clientX - width - 24;
+    if (y + height > window.innerHeight - 12) y = event.clientY - height - 24;
+
+    moveX(Math.max(12, Math.min(x, window.innerWidth - width - 12)));
+    moveY(Math.max(12, Math.min(y, window.innerHeight - height - 12)));
+  };
+
+  certificateLinks.forEach((link) => {
+    link.addEventListener("pointerenter", (event) => {
+      previewVersion += 1;
+      certificatePreviewFrame.src = `${link.href}#toolbar=0&navpanes=0&scrollbar=0`;
+      positionPreview(event);
+      gsap.to(certificatePreview, { autoAlpha: 1, scale: 1, duration: 0.25, ease: "power3.out" });
+    });
+
+    link.addEventListener("pointermove", positionPreview);
+
+    link.addEventListener("pointerleave", () => {
+      const leavingVersion = ++previewVersion;
+      gsap.to(certificatePreview, {
+        autoAlpha: 0,
+        scale: 0.94,
+        duration: 0.2,
+        ease: "power2.out",
+        onComplete: () => {
+          if (leavingVersion === previewVersion) certificatePreviewFrame.removeAttribute("src");
+        },
+      });
+    });
+  });
+}
+
 // Animate Contact
 document.fonts.ready.then(() => {
   gsap.utils.toArray(".contact-content h1, .contact-content p").forEach((el) => {
