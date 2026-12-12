@@ -75,13 +75,13 @@ function build() {
   grid.innerHTML = "";
   items = [];
   const gap = supportsGridHover ? GAP : 64;
-  const cols = Math.max(1, Math.floor(grid.clientWidth / gap));
+  const cols = Math.max(1, Math.ceil(grid.clientWidth / gap));
   const rows = Math.max(1, Math.floor(grid.clientHeight / gap));
-  grid.style.gridTemplateColumns = `repeat(${cols}, ${gap}px)`;
+  grid.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
   grid.style.gridAutoRows = gap + "px";
   for (let i = 0; i < cols * rows; i++) {
     const cell = document.createElement("div");
-    cell.className = "cell";
+    cell.className = "cell grid place-items-center";
     const el = document.createElement("div");
     const color = COLORS[Math.floor(Math.random() * COLORS.length)];
     el.className = "s " + SHAPES[Math.floor(Math.random() * SHAPES.length)];
