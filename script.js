@@ -58,7 +58,7 @@ gsap.ticker.lagSmoothing(0);
 // bg dots
 const GAP = 48,
   RADIUS = 150;
-const supportsGridHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+const supportsGridHover = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 768px)").matches;
 const COLORS = ["#ec4899", "#3b82f6", "#f59e0b", "#10b981", "#8b5cf6", "#ef4444", "#06b6d4", "#facc15"];
 const SHAPES = [
   "h-[22px] w-[22px] rounded-full",
@@ -85,11 +85,11 @@ function build() {
     const el = document.createElement("div");
     const color = COLORS[Math.floor(Math.random() * COLORS.length)];
     el.className = "s " + SHAPES[Math.floor(Math.random() * SHAPES.length)];
+    el.classList.add("bg-[var(--dot)]");
     if (supportsGridHover) {
-      el.classList.add("bg-[var(--dot)]", "will-change-transform");
+      el.classList.add("will-change-transform");
       gsap.set(el, { scaleX: 0.22, scaleY: 0.22 });
     } else {
-      el.style.backgroundColor = color;
       el.style.transform = "scale(0.28)";
     }
     cell.appendChild(el);

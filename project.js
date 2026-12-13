@@ -205,6 +205,12 @@ document.fonts.ready.then(() => {
   if (!img) return;
   const fades = sec.querySelectorAll(".tp-fade");
 
+  if (!window.matchMedia("(min-width: 768px)").matches) {
+    gsap.set(img, { clearProps: "all" });
+    gsap.set(fades, { clearProps: "all" });
+    return;
+  }
+
   const run = () => {
     const tl = gsap.timeline({
       scrollTrigger: {
