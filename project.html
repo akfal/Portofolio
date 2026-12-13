@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https:; object-src 'none'; base-uri 'self'"
+    />
     <title>Akfal Shamid Yunantara</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -144,6 +148,39 @@
         </button>
       </nav>
     </header>
+    <div
+      id="menu-overlay"
+      data-open="false"
+      class="pointer-events-none fixed inset-0 z-40 flex flex-col justify-center bg-neutral-950 px-8 text-white [clip-path:circle(0%_at_100%_0%)] transition-[clip-path] duration-700 ease-[cubic-bezier(.76,0,.24,1)] data-[open=true]:pointer-events-auto data-[open=true]:[clip-path:circle(150%_at_100%_0%)]"
+    >
+      <ul class="space-y-2 text-6xl font-medium tracking-tight">
+        <li>
+          <a href="index.html" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">01</sup>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">02</sup>
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#work" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">03</sup>
+            Work
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="mobile-link block hover:italic hover:opacity-60">
+            <sup class="mr-3 text-sm opacity-50">04</sup>
+            Contact
+          </a>
+        </li>
+      </ul>
+      <p class="absolute bottom-8 left-8 text-xs uppercase tracking-widest opacity-50">Bandung, Indonesia</p>
+    </div>
     <section id="project-hero" class="tech relative mx-auto h-screen w-full overflow-hidden">
       <div class="tp-inner flex h-full flex-col items-center justify-between pb-12 pt-24">
         <div class="tp-fade role-outline flex w-full flex-col justify-center overflow-hidden text-center text-white">

@@ -18,14 +18,24 @@ setInterval(tick, 30000);
 
 // Toggle menu mobile
 function toggleMenu(open) {
+  if (!overlay) return;
   overlay.dataset.open = open;
-  label.textContent = open ? "Close" : "Menu";
-  bar1.style.transform = open ? "translateY(5.5px) rotate(45deg)" : "";
-  bar2.style.transform = open ? "translateY(-5.5px) rotate(-45deg)" : "";
+  overlay.style.pointerEvents = open ? "auto" : "none";
+  overlay.style.clipPath = open ? "circle(150% at 100% 0%)" : "circle(0% at 100% 0%)";
+  if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+  if (label) label.textContent = open ? "Close" : "Menu";
+  if (bar1) bar1.style.transform = open ? "translateY(5.5px) rotate(45deg)" : "";
+  if (bar2) bar2.style.transform = open ? "translateY(-5.5px) rotate(-45deg)" : "";
   document.body.style.overflow = open ? "hidden" : "";
 }
-btn.addEventListener("click", () => toggleMenu(overlay.dataset.open !== "true"));
+if (btn && overlay) {
+  btn.setAttribute("aria-expanded", "false");
+  btn.addEventListener("click", () => toggleMenu(overlay.dataset.open !== "true"));
+}
 document.querySelectorAll(".mobile-link").forEach((a) => a.addEventListener("click", () => toggleMenu(false)));
+addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && overlay?.dataset.open === "true") toggleMenu(false);
+});
 
 // Hide saat scroll turun, show saat scroll naik
 let lastY = scrollY;
